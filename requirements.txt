@@ -1,0 +1,25 @@
+# suppression du cache manuellement rm -rf ~/.cache/pip
+# installer la première fois : pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch torchvision torchaudio
+
+# installer la seconde fois : pip install --no-cache-dir transformers accelerate pathlib numpy regex pymupdf pymupdf4llm duckdb sentence_transformers llama-cpp-python
+
+
+
+--index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://pypi.org/simple
+
+torch==2.3.1+cpu
+torchvision==0.18.1+cpu
+torchaudio==2.3.1+cpu
+
+# le reste de tes deps :
+transformers
+accelerate
+pathlib
+numpy
+regex
+pymupdf
+pymupdf4llm
+duckdb
+sentence_transformers
+llama-cpp-python
